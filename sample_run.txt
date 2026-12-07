@@ -1,0 +1,25 @@
+Sample run (illustrative)
+
+========================================
+     INTERACTIVE CALCULATOR
+        & UNIT CONVERTER
+========================================
+1. Add
+2. Subtract
+3. Multiply
+4. Divide
+5. Unit Converter
+6. Currency Converter
+7. Quit
+Choose an option (1-7): 1
+Enter the first number: 12
+Enter the second number: 8
+Result: 20
+
+Choose an option (1-7): 4
+Enter the first number: 10
+Enter the second number: 0
+Cannot divide by zero. Please try again.
+
+Choose an option (1-7): 7
+Thank you for using the calculator. Goodbye!
